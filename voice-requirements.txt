@@ -1,0 +1,9 @@
+discord.py[voice]>=2.7.1
+discord-ext-voice-recv @ https://github.com/idoldange/discord-ext-voice-recv/archive/4da8413355893ed93798be9b4f3a07bc083875f6.zip
+PyNaCl>=1.5
+davey>=0.2.0
+edge-tts>=7.3
+imageio-ffmpeg>=0.8
+google-genai>=2.25.0
+ddgs
+audioop-lts; python_version >= "3.13"

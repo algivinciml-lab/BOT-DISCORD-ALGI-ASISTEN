@@ -1,0 +1,359 @@
+# PETA KATEGORI PYTHON
+
+## Pengelompokan Fundamental, Library, Module, dan Package
+
+# 1. FUNDAMENTAL PYTHON (DASAR BAHASA)
+Bagian ini merupakan konsep inti yang digunakan untuk menulis program Python.
+
+## A. Tipe Data (Data Types)
+**Tipe data dasar:**
+
+1. `str` — String, menyimpan teks.
+2. `int` — Integer, menyimpan bilangan bulat.
+3. `float` — Menyimpan bilangan desimal.
+4. `bool` — Boolean, menyimpan nilai True atau False.
+5. `complex` — Menyimpan bilangan kompleks.
+**Tipe data koleksi:**
+6. `list` — Menyimpan kumpulan data yang dapat diubah.
+7. `tuple` — Menyimpan kumpulan data yang tidak dapat diubah.
+8. `dict` — Menyimpan data dalam pasangan key dan value.
+9. `set` — Menyimpan kumpulan data unik.
+10. `frozenset` — Set yang tidak dapat diubah.
+
+## B. Variabel dan Konstanta
+
+1. Variabel — Tempat menyimpan nilai.
+2. Konstanta — Nilai yang secara konvensi tidak dimaksudkan untuk diubah.
+
+## C. Operator
+**Operator aritmatika:**
+
+- `+` — Penjumlahan.
+- `-` — Pengurangan.
+- `*` — Perkalian.
+- `/` — Pembagian.
+- `//` — Pembagian bulat.
+- `%` — Modulus atau sisa pembagian.
+- `**` — Perpangkatan.
+**Operator perbandingan:**
+
+- `==` — Sama dengan.
+- `!=` — Tidak sama dengan.
+- `>` — Lebih besar.
+- `<` — Lebih kecil.
+- `>=` — Lebih besar atau sama dengan.
+- `<=` — Lebih kecil atau sama dengan.
+**Operator logika:**
+
+- `and` — Kedua kondisi harus benar.
+- `or` — Minimal satu kondisi benar.
+- `not` — Membalik nilai logika.
+**Operator assignment:**
+
+- `=` — Memberikan nilai.
+- `+=` — Menambahkan nilai.
+- `-=` — Mengurangi nilai.
+- `*=` — Mengalikan nilai.
+- `/=` — Membagi nilai.
+
+## D. Struktur Kontrol (Control Flow)
+
+1. `if` — Percabangan kondisi.
+2. `elif` — Kondisi alternatif.
+3. `else` — Kondisi terakhir.
+4. `for` — Perulangan.
+5. `while` — Perulangan berdasarkan kondisi.
+6. `break` — Menghentikan perulangan.
+7. `continue` — Melanjutkan ke iterasi berikutnya.
+8. `pass` — Instruksi kosong sementara.
+9. `match` — Pencocokan pola (Python 3.10+).
+
+## E. Function dan OOP
+
+1. `def` — Mendefinisikan fungsi.
+2. `return` — Mengembalikan nilai fungsi.
+3. `lambda` — Membuat fungsi anonim.
+4. `class` — Membuat class.
+5. `self` — Referensi instance pada metode class.
+6. `__init__` — Metode inisialisasi objek.
+7. `import` — Mengimpor module.
+8. `from` — Mengimpor bagian tertentu dari module.
+9. `as` — Memberikan alias.
+10. `try` — Memulai penanganan error.
+11. `except` — Menangani error.
+12. `finally` — Blok yang dijalankan setelah proses try selesai.
+13. `raise` — Memunculkan exception.
+
+---
+
+# 2. BUILT-IN FUNCTIONS (FUNGSI BAWAAN)
+Fungsi yang tersedia langsung di Python tanpa perlu import.
+
+## A. Input dan Output
+
+- `print()` — Menampilkan output.
+- `input()` — Menerima input pengguna.
+
+## B. Konversi Data
+
+- `int()` — Mengubah menjadi integer.
+- `float()` — Mengubah menjadi float.
+- `str()` — Mengubah menjadi string.
+- `bool()` — Mengubah menjadi boolean.
+- `complex()` — Membuat bilangan kompleks.
+- `list()` — Membuat list.
+- `tuple()` — Membuat tuple.
+- `dict()` — Membuat dictionary.
+- `set()` — Membuat set.
+
+## C. Pengolahan Data
+
+- `len()` — Menghitung jumlah elemen.
+- `sum()` — Menjumlahkan elemen.
+- `max()` — Mengambil nilai terbesar.
+- `min()` — Mengambil nilai terkecil.
+- `sorted()` — Mengurutkan data.
+- `reversed()` — Membalik urutan iterasi.
+- `enumerate()` — Memberikan indeks.
+- `zip()` — Menggabungkan iterable.
+- `range()` — Membuat rentang angka.
+- `map()` — Menerapkan fungsi pada elemen.
+- `filter()` — Menyaring elemen.
+- `all()` — Memeriksa apakah semua elemen benar.
+- `any()` — Memeriksa apakah ada elemen yang benar.
+
+## D. Matematika
+
+- `abs()` — Nilai absolut.
+- `round()` — Membulatkan angka.
+- `pow()` — Perpangkatan.
+- `divmod()` — Hasil pembagian dan sisanya.
+
+## E. Pemeriksaan dan Informasi
+
+- `type()` — Mengetahui tipe data.
+- `id()` — Identitas objek.
+- `isinstance()` — Memeriksa tipe atau instance.
+- `issubclass()` — Memeriksa hubungan pewarisan class.
+- `callable()` — Memeriksa apakah objek bisa dipanggil.
+- `dir()` — Melihat atribut objek.
+- `help()` — Menampilkan dokumentasi.
+- `hasattr()` — Memeriksa keberadaan atribut.
+- `getattr()` — Mengambil atribut.
+- `setattr()` — Mengatur atribut.
+- `delattr()` — Menghapus atribut.
+
+## F. File dan Eksekusi
+
+- `open()` — Membuka file.
+- `eval()` — Mengevaluasi ekspresi Python.
+- `exec()` — Menjalankan kode Python.
+- `compile()` — Mengompilasi kode.
+- `globals()` — Mengakses namespace global.
+- `locals()` — Mengakses namespace lokal.
+
+---
+
+# 3. PYTHON STANDARD LIBRARY
+Kumpulan module dan package resmi yang didistribusikan bersama Python.
+
+Umumnya tidak membutuhkan instalasi pip.
+
+## A. Matematika
+
+- `math` — Operasi matematika.
+- `random` — Angka acak.
+- `statistics` — Statistik.
+- `decimal` — Desimal presisi.
+- `fractions` — Pecahan.
+- `cmath` — Bilangan kompleks.
+
+## B. Pengolahan Teks dan Data
+
+- `string` — Pengolahan teks.
+- `re` — Regular Expression.
+- `json` — Pengolahan JSON.
+- `csv` — Pengolahan CSV.
+- `textwrap` — Format teks.
+- `difflib` — Membandingkan teks.
+- `collections` — Struktur data tambahan.
+- `pprint` — Tampilan data lebih rapi.
+
+## C. Tanggal dan Waktu
+
+- `datetime` — Tanggal dan waktu.
+- `time` — Pengaturan waktu.
+- `calendar` — Kalender.
+- `zoneinfo` — Zona waktu.
+
+## D. Sistem Operasi dan File
+
+- `os` — Interaksi dengan sistem operasi.
+- `sys` — Informasi interpreter.
+- `pathlib` — Lokasi file dan folder.
+- `shutil` — Operasi file dan folder.
+- `glob` — Pencarian file.
+- `subprocess` — Menjalankan program eksternal.
+- `tempfile` — File sementara.
+- `platform` — Informasi sistem.
+
+## E. Database
+
+- `sqlite3` — Database SQLite.
+- `pickle` — Serialisasi objek Python.
+- `shelve` — Penyimpanan objek.
+- `dbm` — Penyimpanan key-value.
+
+## F. Internet dan Networking
+
+- `urllib` — Pengolahan URL.
+- `http` — Protokol HTTP.
+- `socket` — Komunikasi jaringan.
+- `ssl` — Keamanan koneksi.
+- `webbrowser` — Membuka browser.
+- `smtplib` — Pengiriman email.
+- `imaplib` — Akses email.
+- `ftplib` — Komunikasi FTP.
+- `ipaddress` — Pengolahan alamat IP.
+
+## G. Keamanan
+
+- `hashlib` — Hashing.
+- `secrets` — Random yang aman.
+- `hmac` — Autentikasi berbasis hash.
+
+## H. Concurrency dan Asynchronous
+
+- `threading` — Multithreading.
+- `multiprocessing` — Multiprocessing.
+- `asyncio` — Asynchronous programming.
+- `concurrent.futures` — Pengelolaan pekerjaan concurrent.
+- `queue` — Antrean data.
+
+## I. GUI dan Visualisasi
+
+- `tkinter` — GUI desktop.
+- `turtle` — Gambar dan animasi sederhana.
+- `colorsys` — Konversi sistem warna.
+
+## J. Testing dan Debugging
+
+- `unittest` — Pengujian otomatis.
+- `doctest` — Pengujian dokumentasi.
+- `pdb` — Debugging interaktif.
+- `traceback` — Informasi error.
+- `logging` — Pencatatan aktivitas.
+- `timeit` — Pengukuran waktu eksekusi.
+
+## K. Kompresi dan Arsip
+
+- `zipfile` — File ZIP.
+- `tarfile` — Arsip TAR.
+- `gzip` — Kompresi GZIP.
+- `zlib` — Kompresi data.
+- `bz2` — Kompresi BZIP2.
+- `lzma` — Kompresi LZMA.
+
+## L. Struktur Data dan Algoritma
+
+- `array` — Array numerik.
+- `heapq` — Struktur heap.
+- `bisect` — Pencarian pada list terurut.
+- `itertools` — Iterator dan kombinasi.
+- `functools` — Utilitas fungsi.
+- `enum` — Enumerasi.
+- `dataclasses` — Class penampung data.
+
+---
+
+# 4. THIRD-PARTY PACKAGES (PACKAGE PIHAK KETIGA)
+Package eksternal yang umumnya harus diinstal menggunakan pip.
+
+## A. Web Development
+
+- `flask` — Framework web.
+- `django` — Framework web lengkap.
+- `fastapi` — Framework API.
+- `requests` — HTTP request.
+- `httpx` — HTTP client.
+
+## B. Data Science
+
+- `numpy` — Komputasi numerik.
+- `pandas` — Pengolahan data.
+- `matplotlib` — Visualisasi grafik.
+- `seaborn` — Visualisasi statistik.
+- `scipy` — Komputasi ilmiah.
+
+## C. Artificial Intelligence
+
+- `scikit-learn` — Machine learning.
+- `tensorflow` — Deep learning.
+- `torch` — Framework PyTorch.
+- `transformers` — Model AI Hugging Face.
+- `google-genai` — API Gemini.
+- `openai` — API OpenAI.
+- `groq` — API Groq.
+
+## D. Database
+
+- `sqlalchemy` — ORM database.
+- `pymysql` — Koneksi MySQL.
+- `psycopg` — Koneksi PostgreSQL.
+- `redis` — Koneksi Redis.
+
+## E. Bot dan Automation
+
+- `discord.py` — Bot Discord.
+- `python-telegram-bot` — Bot Telegram.
+- `selenium` — Automasi browser.
+- `beautifulsoup4` — Pengolahan HTML.
+- `playwright` — Automasi dan pengujian browser.
+
+## F. File dan Media
+
+- `pillow` — Pengolahan gambar.
+- `opencv-python` — Computer vision.
+- `pypdf` — Pengolahan PDF.
+- `python-docx` — Pengolahan Word.
+- `openpyxl` — Pengolahan Excel.
+- `python-pptx` — Pengolahan PowerPoint.
+
+## G. Game Development
+
+- `pygame` — Pengembangan game.
+- `arcade` — Pengembangan game 2D.
+
+---
+
+# 5. PERINTAH PIP
+
+- `pip install nama_package` — Instalasi package.
+- `pip uninstall nama_package` — Menghapus package.
+- `pip list` — Melihat package terinstal.
+- `pip show nama_package` — Melihat detail package.
+- `pip freeze` — Melihat package dan versinya.
+- `pip freeze > requirements.txt` — Menyimpan daftar dependency.
+- `pip install -r requirements.txt` — Instalasi dari requirements.
+- `python -m pip install nama_package` — Instalasi melalui interpreter Python tertentu.
+
+---
+
+# 6. RINGKASAN PERBEDAAN
+
+1. FUNDAMENTAL PYTHON:
+Sintaks, variabel, operator, tipe data, percabangan, perulangan, function, dan OOP.
+2. BUILT-IN FUNCTIONS:
+Fungsi bawaan yang dapat langsung digunakan tanpa import.
+3. PYTHON STANDARD LIBRARY:
+Kumpulan module dan package resmi yang disediakan bersama Python.
+4. THIRD-PARTY PACKAGES:
+Kumpulan package eksternal yang umumnya dipasang menggunakan pip.
+5. MODULE:
+Satu file Python yang berisi kode dan dapat di-import.
+6. PACKAGE:
+Kumpulan module yang dikelompokkan dalam sebuah struktur.
+7. LIBRARY:
+Istilah umum untuk kumpulan kode yang menyediakan fungsionalitas tertentu.
+CATATAN:
+Standard Library bukan kategori yang sepenuhnya terpisah dari module dan package. Standard Library berisi keduanya. Begitu juga sebuah library dapat berbentuk satu module atau sebuah package.
